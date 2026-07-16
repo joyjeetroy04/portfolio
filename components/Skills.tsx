@@ -28,7 +28,7 @@ export default function Skills() {
 
             <div className="h-3 bg-white/10 rounded-full">
               <div
-                className="h-3 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full"
+                className="h-3 bg-linear-to-r from-purple-500 to-blue-500 rounded-full"
                 style={{
                   width: `${skill.level}%`,
                 }}

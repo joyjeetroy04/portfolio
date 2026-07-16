@@ -16,7 +16,7 @@ const experiences = [
   },
 
   {
-    date: "2024 - 2025",
+    date: "01stMay 2026 - 30th June 2026",
     role: "Business Development Associate",
     company: "Urban Company",
     details: [
@@ -44,7 +44,7 @@ export default function Experience() {
             viewport={{ once: true }}
             className="relative border-l border-purple-500/30 pl-10"
           >
-            <div className="absolute left-[-9px] top-0 h-4 w-4 rounded-full bg-purple-500" />
+            <div className="absolute -left-2.25 top-0 h-4 w-4 rounded-full bg-purple-500" />
 
             <span className="text-purple-400">
               {exp.date}

@@ -138,7 +138,7 @@ export default function Hero() {
             </motion.div>
 
             {/* Profile Image */}
-            <div className="relative h-[450px] w-[350px] rounded-3xl overflow-hidden border border-purple-500/30 bg-white/5 backdrop-blur-xl shadow-[0_0_50px_rgba(168,85,247,0.25)]">
+            <div className="relative h-112.5 w-87.5 rounded-3xl overflow-hidden border border-purple-500/30 bg-white/5 backdrop-blur-xl shadow-[0_0_50px_rgba(168,85,247,0.25)]">
               <Image
                 src="/profile.jpg"
                 alt="Joyjeet Roy"

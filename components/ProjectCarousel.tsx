@@ -30,7 +30,7 @@ export default function ProjectCarousel({ images }: Props) {
   };
 
   return (
-    <div className="relative w-full h-[300px] rounded-3xl overflow-hidden border border-white/10">
+    <div className="relative w-full h-75 rounded-3xl overflow-hidden border border-white/10">
       <Image
         src={images[current]}
         alt="Project"
