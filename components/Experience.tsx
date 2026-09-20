@@ -1,36 +1,42 @@
 "use client";
 
 import { motion } from "framer-motion";
-<section id="experience" className="max-w-7xl mx-auto px-6 py-24"></section>
+
 const experiences = [
   {
-    date: "June 2025 - July 2025",
-    role: "AI Engineer Intern",
-    company: "366pi Technologies",
+    date: "August 2026 - Present",
+    role: "PE CX Multichannel Helpdesk",
+    company: "Cognizant",
     details: [
-      "Worked on Retrieval-Augmented Generation (RAG) workflows.",
-      "Built semantic search systems using ChromaDB and embeddings.",
-      "Improved document Q&A functionality.",
-      "Collaborated on scalable AI applications.",
+      "Provide L1 technical support for Sprinklr, assisting with issue identification, troubleshooting, and resolution.",
+      "Handle support requests through a multichannel helpdesk environment while maintaining customer-focused communication.",
+      "Investigate issues, document cases, and escalate complex problems within established support workflows.",
     ],
   },
-
   {
-    date: "01stMay 2026 - 30th June 2026",
-    role: "Business Development Associate",
+    date: "May 2026 - June 2026",
+    role: "Quality Assessment & Operations Associate",
     company: "Urban Company",
     details: [
-      "Managed customer and provider communication.",
-      "Handled lead qualification and customer engagement.",
-      "Worked on target-driven business operations.",
-      "Coordinated issue resolution and stakeholder support.",
+      "Conducted quality assessments, operational audits, and partner performance evaluations to support service standards.",
+      "Managed reporting, customer feedback analysis, and performance tracking using Excel and Google Sheets.",
+    ],
+  },
+  {
+    date: "June 2025 - July 2025",
+    role: "Technology Intern",
+    company: "366pi Technologies",
+    details: [
+      "Worked on Retrieval-Augmented Generation (RAG) workflows and backend integration using Python and Streamlit.",
+      "Built semantic search systems using ChromaDB and vector embeddings.",
+      "Contributed to context-aware question-answering functionality.",
     ],
   },
 ];
 
 export default function Experience() {
   return (
-    <section className="max-w-7xl mx-auto px-6 py-32">
+    <section id="experience" className="max-w-7xl mx-auto px-6 py-32">
       <h2 className="text-5xl font-bold mb-20">
         Experience
       </h2>
@@ -38,15 +44,15 @@ export default function Experience() {
       <div className="space-y-16">
         {experiences.map((exp) => (
           <motion.div
-            key={exp.role}
+            key={`${exp.company}-${exp.role}`}
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="relative border-l border-purple-500/30 pl-10"
           >
-            <div className="absolute -left-2.25 top-0 h-4 w-4 rounded-full bg-purple-500" />
+            <div className="absolute left-[-8.5px] top-1.5 h-4 w-4 rounded-full bg-purple-500 ring-4 ring-black" />
 
-            <span className="text-purple-400">
+            <span className="text-purple-400 text-sm font-medium">
               {exp.date}
             </span>
 
@@ -58,9 +64,9 @@ export default function Experience() {
               {exp.company}
             </p>
 
-            <ul className="space-y-2 text-gray-300">
+            <ul className="space-y-2 text-gray-300 list-disc list-inside">
               {exp.details.map((item) => (
-                <li key={item}>• {item}</li>
+                <li key={item}>{item}</li>
               ))}
             </ul>
           </motion.div>
